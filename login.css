@@ -1,0 +1,165 @@
+/* RESET + BODY */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* 🌸 LIGHT MODE */
+.light {
+  background: linear-gradient(to right, #2b0321, #871959, #c378a4);
+  min-height: 100vh;
+}
+
+/* 🌙 DARK MODE */
+.dark {
+  background: linear-gradient(to right, #000000, #1a1a2e, #16213e);
+  min-height: 100vh;
+}
+
+/* CENTER CONTAINER */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* CARD BOX */
+.login-box {
+  background: rgb(173, 121, 199);
+  padding: 40px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* HEADINGS */
+.login-box h1,
+.login-box h2 {
+  margin-bottom: 8px;
+}
+
+.login-box p {
+  color: #111;
+  font-size: 14px;
+}
+
+/* INPUT FIELDS */
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: 1px solid #4e1505;
+  outline: none;
+  transition: 0.2s;
+}
+
+.login-box input:focus {
+  border-color: #871959;
+  box-shadow: 0 0 5px rgba(135, 25, 89, 0.5);
+}
+
+/* PASSWORD FIELD */
+.password-field {
+  position: relative;
+}
+
+.toggle {
+  position: absolute;
+  right: 10px;
+  top: 15px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #667eea;
+}
+
+/* OPTIONS */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.options a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #4e4269;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #232748;
+  transform: scale(1.03);
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+/* SIGNUP TEXT */
+.signup {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+/* 🌙 DARK MODE STYLING */
+.dark .login-box {
+  background: #222;
+  color: white;
+}
+
+.dark .login-box p {
+  color: #ddd;
+}
+
+.dark input {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+.dark input:focus {
+  border-color: #c378a4;
+}
+
+.dark button {
+  background: #444;
+}
+
+.dark button:hover {
+  background: #666;
+}
+
+/* 🌟 THEME BUTTON (top-right) */
+.theme-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 8px 12px;
+  width: auto;
+  border-radius: 6px;
+  background: #4e4269;
+  color: white;
+  cursor: pointer;
+}
+
+.dark .theme-btn {
+  background: #333;
+}
